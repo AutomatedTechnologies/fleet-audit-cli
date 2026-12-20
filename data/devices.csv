@@ -1,0 +1,9 @@
+serial,model,osVersion,enrolled,supervised,managedLostModeReady,lastCheckIn
+C02XL0AAJ1H0,iPad Air,17.4.1,true,true,true,2026-12-17
+C02XL0BBJ1H0,iPad Air,17.4.1,true,true,true,2026-12-16
+C02XL0CCJ1H0,iPad 10th gen,17.2,true,true,false,2026-12-15
+C02XL0DDJ1H0,iPad 10th gen,16.7.2,true,true,false,2026-11-02
+C02XL0EEJ1H0,MacBook Air,14.5,true,false,false,2026-12-17
+C02XL0FFJ1H0,MacBook Pro,15.1,true,false,false,2026-12-18
+C02XL0GGJ1H0,iPhone 15,17.4,true,true,true,2026-12-14
+C02XL0HHJ1H0,iPhone 13,16.6.1,false,false,false,2026-09-30
