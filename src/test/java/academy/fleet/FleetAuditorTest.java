@@ -80,6 +80,7 @@ public final class FleetAuditorTest {
         check("cli version exit 0", versionExit == 0
                 && outBuf.toString(StandardCharsets.UTF_8).trim()
                         .equals("Fleet Audit CLI " + Main.VERSION));
+        check("cli version is 0.2.0", Main.VERSION.equals("0.2.0"));
         int unknownExit = Main.run(new String[] {"--bogus"}, out, err);
         check("cli unknown option exit 2", unknownExit == 2
                 && errBuf.toString(StandardCharsets.UTF_8).contains("unknown option --bogus"));

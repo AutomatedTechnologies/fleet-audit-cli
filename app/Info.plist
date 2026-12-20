@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>Fleet Audit CLI</string>
+	<key>CFBundleDisplayName</key>
+	<string>Fleet Audit CLI</string>
+	<key>CFBundleExecutable</key>
+	<string>Fleet Audit CLI</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.detroitautomationacademy.fleet-audit-cli</string>
+	<key>CFBundleVersion</key>
+	<string>0.2.0</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.2.0</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleIconFile</key>
+	<string>FleetAuditCLI</string>
+	<key>CFBundleGetInfoString</key>
+	<string>Fleet Audit CLI 0.2.0, © 2026 Detroit Automation Academy</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>10.15</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Fleet Audit CLI opens Terminal to run the command-line fleet report.</string>
+</dict>
+</plist>
