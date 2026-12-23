@@ -11,15 +11,15 @@
 	<key>CFBundleIdentifier</key>
 	<string>com.detroitautomationacademy.fleet-audit-cli</string>
 	<key>CFBundleVersion</key>
-	<string>0.2.0</string>
+	<string>0.2.1</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.2.0</string>
+	<string>0.2.1</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleIconFile</key>
 	<string>FleetAuditCLI</string>
 	<key>CFBundleGetInfoString</key>
-	<string>Fleet Audit CLI 0.2.0, © 2026 Detroit Automation Academy</string>
+	<string>Fleet Audit CLI 0.2.1, © 2026 Detroit Automation Academy</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>10.15</string>
 	<key>LSApplicationCategoryType</key>

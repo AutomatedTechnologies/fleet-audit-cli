@@ -1,0 +1,24 @@
+name: build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Package, identity gate, and launcher execution gate
+        run: python3 tools/package.py
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Fleet-Audit-CLI-0.2.1
+          path: dist/Fleet-Audit-CLI-0.2.1.zip
+          if-no-files-found: error

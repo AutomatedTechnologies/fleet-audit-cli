@@ -1,6 +1,6 @@
 #!/bin/sh
 PATH="/usr/bin:/bin:/usr/sbin:/sbin:${PATH:-}"
-# Fleet Audit CLI 0.2.0 — find Java 17+ and run the jar.
+# Fleet Audit CLI 0.2.1 — find Java 17+ and run the jar.
 # Java is required and NOT bundled in this app. Candidates, in order:
 # $JAVA_HOME, /usr/libexec/java_home -v 17+, java on PATH, and the
 # JavaDistro bundled runtime. Each candidate's major version is
@@ -47,7 +47,7 @@ if [ -z "$JAVA" ]; then
 fi
 
 if [ -z "$JAVA" ]; then
-  echo "Fleet Audit CLI 0.2.0 needs Java 17 or newer, which is not bundled in this app." >&2
+  echo "Fleet Audit CLI 0.2.1 needs Java 17 or newer, which is not bundled in this app." >&2
   if [ -n "$FOUND_OLD" ]; then
     echo "Found only: $FOUND_OLD" >&2
   else

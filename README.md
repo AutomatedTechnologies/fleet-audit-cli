@@ -1,10 +1,10 @@
-# Fleet Audit CLI 0.2.0
+# Fleet Audit CLI 0.2.1
 
 Detroit Automation Academy. A read-only device-fleet inventory report
 from a CSV export: enrollment, supervision, Managed Lost Mode gaps,
 OS/model spread, stale check-ins. Nothing is changed; the tool only reads.
 
-0.2.0 is a real macOS app bundle, `Fleet Audit CLI.app`. It is a
+0.2.1 is a real macOS app bundle, `Fleet Audit CLI.app`. It is a
 command-line tool, so launching the app opens Terminal and runs the
 report there: with no argument it audits the bundled sample fleet
 (8 devices).
@@ -43,4 +43,4 @@ Sample: `data/devices.csv` (8 devices), also bundled in the jar
 and in the app's Resources as the no-argument default.
 
 Unsigned (ad-hoc signed launcher), status testing. Academy License
-(revocable). Source in `src/`; rebuild with `./build-0.2.0.sh`.
+(revocable). Source in `src/`; rebuild with `./build-0.2.1.sh`.
